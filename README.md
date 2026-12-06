@@ -123,8 +123,10 @@ It is checked by more than a thousand automated tests on every change.
 
 ## Sister app
 
-**[नारद Stock News](https://naradnews.vercel.app)**: market news on listed
-Indian companies, the source of the news inside Portfolio.
+**[नारद Stock News](https://github.com/narayanudit11/narad-stock-news)**
+([open the app](https://naradnews.vercel.app)): news on every listed Indian
+company you follow, with alerts and a "why it moved" check on big moves. It is
+the source of the news inside Portfolio.
 
 ---
 
